@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "2026-11-23T04:53:07.494Z",
+  "version": "1.10.0",
+  "verifiedDate": "2026-11-22",
+  "matchedPages": [
+    "/",
+    "/course/setup-and-cli/",
+    "/course/exceptions/",
+    "/course/collections-and-pipelines/",
+    "/course/data-and-persistence/",
+    "/course/machine-contracts/",
+    "/course/isolation-and-observability/",
+    "/evidence/"
+  ],
+  "search": true
+}

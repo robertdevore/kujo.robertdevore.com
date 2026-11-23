@@ -54,5 +54,12 @@
   "integration": {
     "remoteBaseline": "f960c8d",
     "note": "Remote main had already published the base 1.10 upgrade on November20. This session adds contract teaching/tests, refreshed source ledger and correct executable versus archive digest; merges current main including portable receipts before final deployment."
+  },
+  "deployment": {
+    "versionId": "ad41b8e1-8f31-411c-9ae2-5137d6276cde",
+    "sourceCommit": "d7f52884558666f4f28adcb363efb3d6ab827218",
+    "production": "evidence/production-v1-10.json",
+    "courseCI": "https://github.com/robertdevore/kujo.robertdevore.com/actions/runs/45114411314",
+    "status": "passed"
   }
 }
