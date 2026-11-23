@@ -28,7 +28,7 @@ Run check --json on the success example, then run the breaking example with --js
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.9.0 runtime.
+From the course repository root, use the pinned Kujo 1.10.0 runtime.
 
 {{command}}
 
@@ -69,3 +69,7 @@ print(to_json(read_stdin(4)))
 ```
 
 [Download this example](/examples/supplemental/v1-5-stdin.kujo). The repository release verifier supplies its fixtures and records success and failure diagnostics.
+
+## Optional measurement fields
+
+The 1.10 runtime adds native-entry and dispatch counters to measurement reports. Older v1 reports may omit them. Treat a missing counter as unavailable, not zero. Function entries, native boundaries and dispatches count different events; their ratio is not a native-code coverage percentage, and counts alone do not establish a speed improvement. See the [tagged measurement contract](https://github.com/kujolang/kujo/blob/v1.10.0/docs/RUNTIME_MEASUREMENTS.md).

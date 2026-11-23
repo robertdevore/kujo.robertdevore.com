@@ -28,7 +28,7 @@ A timeout inside one tool does not bound the entire workflow. A language's defau
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.9.0 runtime.
+From the course repository root, use the pinned Kujo 1.10.0 runtime.
 
 {{command}}
 
@@ -59,3 +59,9 @@ The top-level cooperative scheduler normally uses a 120-second deadline. `--sche
 ## Measurements are observations
 
 Kujo 1.6 includes a runtime-measurement foundation. Watchdog telemetry and RunLedger evidence correlation remain companion concerns. Measurements can explain timing and lifecycle behavior; they do not authenticate an effect, authorize continuation, or replace a durable Dispatch checkpoint. Keep private payloads and credentials out of observational records.
+
+## Runtime optimization boundaries
+
+Kujo 1.10 reduces copying and reuses eligible compiled loops while preserving checked writes and retained snapshots. These are implementation changes, not permission to assume constant-time collection updates. Ordinary `kujo run` remains the course's VM path. JIT remains opt-in and experimental; historical workload timings are not general performance guarantees.
+
+VM-owned JIT memory reclamation is verified upstream on macOS and Linux. The pinned Windows backend can retain executable memory after VM destruction. Use external resource limits and process lifecycle controls where required; capability controls do not provide memory isolation.

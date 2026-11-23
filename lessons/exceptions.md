@@ -28,7 +28,7 @@ Do not swallow assertion failures in a broad catch meant for I/O. Do not report 
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.9.0 runtime.
+From the course repository root, use the pinned Kujo 1.10.0 runtime.
 
 {{command}}
 
@@ -51,3 +51,20 @@ Return Result for an invalid quantity and throw for an impossible internal state
 - I catch only where a recovery decision is possible.
 - I assert the reason in negative tests.
 - I keep failed work distinguishable from success.
+
+## Invalid calls in 1.10
+
+Wrong argument counts and attempts to call a non-callable value now reach VM exception handlers, including a handler in the caller. The interpreter also raises an error for a non-callable value; code must not rely on its former zero result.
+
+```kujo
+func target(value) { return value }
+func relay() { target() }
+mut recovered := false
+try { relay() } except err { recovered = true }
+assert(recovered)
+assert_equal(target(7), 7)
+```
+
+The interpreter may print type-checking warnings before executing this deliberately invalid call. A caught runtime failure and a warning are separate observations. Without a handler, these invalid calls exit with status 4. Run the [1.10 contract example](/examples/supplemental/v1-10-contracts.kujo); evidence/v1-10-checks.json retains the actual output and diagnostics from both runtimes.
+
+Exercise: put the invalid call one function below your recovery boundary, then prove that a subsequent valid call still succeeds.

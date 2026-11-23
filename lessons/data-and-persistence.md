@@ -26,7 +26,7 @@ Do not use a timestamp as the only identity for reproducible evidence. Do not eq
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.9.0 runtime.
+From the course repository root, use the pinned Kujo 1.10.0 runtime.
 
 {{command}}
 
@@ -69,3 +69,9 @@ The release also makes database pool admission FIFO and wakes waiting callers wh
 Use `parse_csv_rows(text)` when every record is data. It returns arrays of strings and preserves leading zeros, decimal spelling and empty fields. All rows must have the same width; malformed quotes and inconsistent widths raise errors. Input is bounded to 8 MiB and 1,000,000 total fields. The existing `parse_csv` still treats the first record as headers and performs numeric conversion.
 
 The [1.9 contract example](/examples/supplemental/v1-9-contracts.kujo) checks that `001` and `2.00` survive parsing as strings. Exercise: parse an identifier column without losing its leading zeros, then explicitly convert only the quantity column.
+
+## JSON numeric and key boundaries in 1.10
+
+Decimal and exponent tokens parse to correctly rounded IEEE-754 values. An integer token such as `9007199254740993` retains its integer value, while `9007199254740993.0` rounds to the nearest representable float. Correct rounding does not make arbitrary decimal values exact. Preserve identifiers as strings when their spelling or precision matters.
+
+JSON object keys serialize lexicographically across dictionary representations: `"10"` precedes `"2"`. Neither numeric key order nor struct-like declaration order is a JSON serialization contract. The [1.10 contract example](/examples/supplemental/v1-10-contracts.kujo) asserts these numeric and ordering boundaries.

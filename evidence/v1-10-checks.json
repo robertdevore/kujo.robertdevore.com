@@ -1,0 +1,75 @@
+{
+  "version": "1.10.0",
+  "date": "2026-11-22",
+  "receipts": [
+    {
+      "name": "success",
+      "args": [
+        "run",
+        "--untrusted",
+        "examples/supplemental/v1-10-contracts.kujo"
+      ],
+      "exit": 0,
+      "stdout": "Call recovery, ordered writes and JSON boundaries verified\n",
+      "stderr": ""
+    },
+    {
+      "name": "arity",
+      "args": [
+        "run",
+        "--untrusted",
+        "work/v1-10/arity.kujo"
+      ],
+      "exit": 4,
+      "stdout": "",
+      "stderr": "[KUJOVM001] [vm] Runtime Error: target expects 1 arguments, got 0\n  --> 0:0\n\n"
+    },
+    {
+      "name": "noncallable",
+      "args": [
+        "run",
+        "--untrusted",
+        "work/v1-10/noncallable.kujo"
+      ],
+      "exit": 4,
+      "stdout": "",
+      "stderr": "[KUJOVM001] [vm] Runtime Error: Cannot call non-function; the value being called is not callable. Pass a function, closure, or imported callable value instead.\n  --> 0:0\n   = help: Call only functions, closures, methods, or imported callable values.\n\n"
+    },
+    {
+      "name": "success",
+      "args": [
+        "run",
+        "--untrusted",
+        "--interpreter",
+        "examples/supplemental/v1-10-contracts.kujo"
+      ],
+      "exit": 0,
+      "stdout": "Call recovery, ordered writes and JSON boundaries verified\n",
+      "stderr": "Type checking warnings:\n  [KUJORUN001] [runtime] Type Error: Function 'target' expects 1-1 arguments but got 0\n  --> 0:0\n\n  [KUJORUN001] [runtime] Type Error: Cannot call 'number' with non-callable type Int\n  --> 0:0\n\n\n"
+    },
+    {
+      "name": "arity",
+      "args": [
+        "run",
+        "--untrusted",
+        "--interpreter",
+        "work/v1-10/arity.kujo"
+      ],
+      "exit": 4,
+      "stdout": "",
+      "stderr": "Type checking warnings:\n  [KUJORUN001] [runtime] Type Error: Function 'target' expects 1-1 arguments but got 0\n  --> 0:0\n\n\n[KUJORUN001] [runtime] Runtime Error: target expects 1 arguments, got 0\n  --> 0:0\n\n"
+    },
+    {
+      "name": "noncallable",
+      "args": [
+        "run",
+        "--untrusted",
+        "--interpreter",
+        "work/v1-10/noncallable.kujo"
+      ],
+      "exit": 4,
+      "stdout": "",
+      "stderr": "Type checking warnings:\n  [KUJORUN001] [runtime] Type Error: Cannot call 'number' with non-callable type Int\n  --> 0:0\n\n\n[KUJORUN001] [runtime] Runtime Error: Cannot call non-function 'number'. Pass a function, closure, or imported callable value instead.\n  --> 0:0\n   = help: Call only functions, closures, methods, or imported callable values.\n\n"
+    }
+  ]
+}

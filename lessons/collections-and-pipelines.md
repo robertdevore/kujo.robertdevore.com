@@ -24,7 +24,7 @@ The example copies defaults, replaces a field, builds a new list, and applies a 
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.9.0 runtime.
+From the course repository root, use the pinned Kujo 1.10.0 runtime.
 
 {{command}}
 
@@ -75,3 +75,9 @@ Missing intermediate containers and invalid indices fail without publishing a pa
 `sort_by(items, comparator)` returns a new array. The comparator returns an integer: negative for before, zero for tied, positive for after. Ties preserve input order. Callback errors propagate; the input remains unchanged, but callback side effects remain. Define a consistent ordering and retain ordinary capability restrictions.
 
 Run the [1.9 contract example](/examples/supplemental/v1-9-contracts.kujo) with `kujo run --untrusted examples/supplemental/v1-9-contracts.kujo`. It checks nested-write recovery, snapshot isolation and stable sorting in both runtime verification paths. Exercise: sort equal-priority jobs by priority alone and prove that their original relative order survives.
+
+## Failure boundaries and duplicate keys
+
+A failed nested write leaves that write's root unchanged; it does not undo earlier successful statements. In the [1.10 contract example](/examples/supplemental/v1-10-contracts.kujo), a valid update survives a later out-of-bounds write, while a retained copy still has its original values. This is statement-level failed-write atomicity, not a transaction around a sequence of statements.
+
+Dictionary literals evaluate value expressions in source order even when a later duplicate key overwrites an earlier entry. The last value wins, but effects from the overwritten expression still occur. Avoid relying on duplicate keys to skip computation.
