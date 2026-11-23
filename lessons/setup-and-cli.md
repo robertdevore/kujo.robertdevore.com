@@ -61,6 +61,6 @@ npm install --global @kujolang/kujo-runtime@1.10.0
 kujo --version
 ```
 
-Expected output: `kujo 1.10.0`. Node/npm is needed for this installation route; ordinary Kujo programs run in the native runtime. Native archives are an alternative. No 1.6 Cargo registry publication is claimed; building the tagged source requires Rust.
+Expected output: `kujo 1.10.0`. Node/npm is needed for this installation route; ordinary Kujo programs run in the native runtime. Native archives are an alternative. You can also build the tagged source with Rust.
 
 For a standalone native installation, `kujo upgrade` supports upgrading an existing 1.3+ runtime. For npm-managed installations, update through npm instead. These runtime packages are public; experimental participant SDK packages are separate and remain private/unpublished.

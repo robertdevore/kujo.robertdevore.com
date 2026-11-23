@@ -50,5 +50,9 @@
     "ArgParser field precedence and depth limit differences source-reviewed only",
     "JIT remains experimental; Windows executable-memory retention remains upstream limitation",
     "No separate full course execution claimed on every release platform"
-  ]
+  ],
+  "integration": {
+    "remoteBaseline": "f960c8d",
+    "note": "Remote main had already published the base 1.10 upgrade on November20. This session adds contract teaching/tests, refreshed source ledger and correct executable versus archive digest; merges current main including portable receipts before final deployment."
+  }
 }

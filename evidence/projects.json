@@ -164,7 +164,7 @@
       "cwd": "temporary independent copy",
       "exit": 0,
       "signal": null,
-      "stdout": "\n============================================================\nTest Results\n============================================================\n  ✓ unknown goal rejected (3ms)\n  ✓ excess budget rejected (2ms)\n  ✓ correct count accepted (1ms)\n  ✓ plausible wrong count rejected (1ms)\n  ✓ extra action rejected (1ms)\n\nTests: 5 total, 5 passed, 0 failed\nTime:  13ms\n============================================================\n\nAll tests passed! ✨\n",
+      "stdout": "\n============================================================\nTest Results\n============================================================\n  ✓ unknown goal rejected (2ms)\n  ✓ excess budget rejected (2ms)\n  ✓ correct count accepted (2ms)\n  ✓ plausible wrong count rejected (2ms)\n  ✓ extra action rejected (2ms)\n\nTests: 5 total, 5 passed, 0 failed\nTime:  13ms\n============================================================\n\nAll tests passed! ✨\n",
       "stderr": ""
     },
     {

@@ -20,6 +20,8 @@ assert.ok(!fs.readFileSync('output/projects/capstone/src/main.kujo','utf8').incl
 
 // All learner-facing version surfaces must agree with executed verification.
 const verified=JSON.parse(fs.readFileSync('output/verification.json'));
+assert.match(verified.commands.doctor.stdout, /cwd: <course-root>/);
+assert.equal(JSON.parse(verified.commands.docgen.stdout).output_dir, '<course-root>/work/docgen');
 assert.equal(course.version,verified.version);
 assert.equal(course.verifiedDate,verified.verifiedDate);
 assert.equal(JSON.parse(fs.readFileSync('evidence/release.json')).tag_name,'v'+verified.version);
@@ -27,3 +29,5 @@ assert.ok(fs.readFileSync('output/assets/js/course.js','utf8').includes(`Capture
 assert.ok(fs.readFileSync('output/projects/capstone/src/main.kujo','utf8').includes(`"runtime": "${verified.version}"`));
 assert.match(routes.get('/'),/<title>Clarity\. Context\. Control\.<\/title>/);
 assert.match(routes.get('/'),/<meta property="og:title" content="Clarity\. Context\. Control\."/);
+const shownDate=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(course.verifiedDate+'T00:00:00Z'));
+assert.ok(routes.get('/course/setup-and-cli/').includes(`<time datetime="${course.verifiedDate}">${shownDate}</time>`),'visible verification date must match machine date');

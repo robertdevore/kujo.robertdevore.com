@@ -56,4 +56,4 @@ Define a Report struct with a method that computes a derived value. Create a sep
 
 ## Contract versus release behavior
 
-> Kujo 1.9.0 fixes the tested struct-field assignment: both runtimes update the field from 3 to 4. The course example still uses construction and reads. Qualified custom-enum matching remains a VM/interpreter discrepancy; use the verified Result/Option patterns or an explicitly labeled interpreter fallback. See [the evidence ledger](/evidence/) for exact probes and runtime results.
+> Kujo 1.10.0 preserves the struct-field assignment fix from 1.9.0: both runtimes update the field from 3 to 4. The course example still uses construction and reads. Qualified custom-enum matching remains a VM/interpreter discrepancy; use the verified Result/Option patterns or an explicitly labeled interpreter fallback. See [the evidence ledger](/evidence/) for exact probes and runtime results.

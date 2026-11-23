@@ -33,7 +33,7 @@ Browser QA is performed through the Codex in-app browser and recorded in `eviden
 
 ## Known runtime boundaries
 
-See `evidence/runtime-discrepancies.json` and the public evidence page. Minimal official-release probes reproduce VM/interpreter disagreements in struct assignment and qualified custom-enum matching. Builtin-name collisions were separately tested and are not mislabeled as mutable-collection failures. Course examples avoid the affected patterns and state the limits explicitly. The Kujo core checkout was not modified.
+See `evidence/runtime-discrepancies.json` and the public evidence page. The qualified custom-enum probe differs between the VM and interpreter on 1.10.0. Both runtimes now pass the struct assignment probe. Builtin-name collisions were separately tested and are not mislabeled as mutable-collection failures. Course examples avoid the affected patterns and state the limits explicitly. The Kujo core checkout was not modified.
 
 The framework `test-run` path is interpreter-hosted; test modules are imported inside test bodies because top-level imports were not available there in the tested runner. VM assertion entrypoints independently cover application behavior.
 
