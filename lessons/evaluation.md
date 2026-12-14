@@ -16,7 +16,7 @@ A failed evaluation may justify revision only if the action can be repeated safe
 
 ## Ecosystem boundary
 
-The Kujo Eval project provides suite/report workflows, but evaluation remains an architectural responsibility even in a plain script. Inspect its current fixture and report contracts if you adopt it. The course's pure evaluator remains usable without an ecosystem dependency.
+[Kujo Eval 2.0.0](https://github.com/kujolang/eval/releases/tag/v2.0.0) applies these patterns to standalone suites, workflows, and release gates. It reports pass, assertion failure, and incomplete evaluation separately. In CI, treat exit `2` as an incomplete or invalid evaluation and inspect the saved receipt and coverage. See the [Eval guide](https://docs.kujolang.ai/tools/eval/). The course example runs with the pinned Kujo 1.10.0 runtime and has no Eval dependency.
 
 ## Professional pattern
 
