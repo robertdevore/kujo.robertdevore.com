@@ -1,0 +1,16 @@
+// A review list for the two service proposals in Presentations 0.4.0.
+let decks := [
+    {"slug": "northline-hvac", "slides": 8},
+    {"slug": "brassline-plumbing", "slides": 8}
+]
+let saved := to_json({"schema": "review/v1", "decks": decks})
+let review := parse_json(saved)
+assert_equal(review["schema"], "review/v1")
+mut total := 0
+for deck in review["decks"] {
+    assert(deck["slides"] > 0)
+    total += deck["slides"]
+    print("https://presentations.kujolang.ai/" + deck["slug"] + "/")
+}
+assert_equal(total, 16)
+print(total)

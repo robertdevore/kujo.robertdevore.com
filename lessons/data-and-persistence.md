@@ -50,6 +50,20 @@ Create a versioned local state file and a migration fixture. Validate both befor
 - I test values as well as serialization.
 - I keep database and filesystem authority distinct.
 
+## Count slides for a client review
+
+[Kujo Presentations 0.4.0](https://docs.kujolang.ai/showcases/presentations/) added 102 new decks to the four original demos. Suppose a reviewer needs to check just two proposals before a client meeting. Open [Northline HVAC](https://presentations.kujolang.ai/northline-hvac/) and [Brassline Plumbing](https://presentations.kujolang.ai/brassline-plumbing/). Each has eight slides.
+
+The [review list example](/examples/supplemental/presentations.kujo) stores each deck’s URL slug and slide count in JSON. It reads the list back, checks the schema and prints the review links and total. The list is a snapshot you can use offline. The program never fetches the slides.
+
+From the course repository root, run the example.
+
+```bash
+kujo run --untrusted examples/supplemental/presentations.kujo
+```
+
+Expect two links followed by `16`. Change the plumbing count to `7` and run it again. The JSON still parses, but the total fails the check. Change the count to `0` and the program stops earlier. Which check caught each mistake?
+
 ## PostgreSQL beyond the local build
 
 Kujo 1.5.0 adds db_pool_postgres_tls for verified TLS pooling. The API requires an explicit TCP hostname and caller-supplied PEM CA bundle, verifies the certificate chain and hostname, and bounds connection, acquisition, and statement time. The legacy db_pool PostgreSQL path does not provide that TLS contract.
