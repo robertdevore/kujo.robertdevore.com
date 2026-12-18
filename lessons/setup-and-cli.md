@@ -22,6 +22,8 @@ A syntax error occurs before execution; changing capabilities cannot fix it. A r
 
 In VS Code, install [Kujo Language Tools](https://marketplace.visualstudio.com/items?itemName=kujolang.kujo-language-tools) from the Marketplace. Open `examples/02.kujo` to see syntax highlighting and the Kujo K in Explorer and tabs.
 
+For Cursor, Windsurf (now Devin Desktop) or VSCodium, install the VSIX from the [editor setup guide](https://docs.kujolang.ai/learn/editor-support/). For Zed, follow the development extension instructions on the same page.
+
 Use an editor integration that starts `kujo lsp` over standard input/output. Confirm the server binary is the same release your terminal uses. Keep diagnostics in the language server rather than writing editor-specific approximations of Kujo syntax. Lesson 21 returns to navigation, completion, and protocol limits.
 
 ## Working example

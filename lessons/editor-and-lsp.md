@@ -14,6 +14,8 @@ Kujo 1.8 shares one analyzed-program model between CLI checking and the LSP. Dia
 
 If you use VS Code, follow the [Kujo Language Tools setup guide](https://docs.kujolang.ai/learn/editor-support/). The K icon identifies the file type. To check that the language server is running, hover over a function and inspect its signature.
 
+For Cursor, Windsurf (now Devin Desktop) or VSCodium, install the VSIX from the [editor setup guide](https://docs.kujolang.ai/learn/editor-support/). For Zed, follow the development extension instructions on the same page.
+
 Point the adapter at the same pinned binary used by your terminal. Open the course repository as the project root. Introduce a syntax error, inspect its location, repair it, and run the normal VM command. Then navigate to an exported function and compare what the editor shows with its source documentation.
 
 The success example intentionally uses an ordinary function: editor integration should improve routine work, not require a special syntax dialect. The breaking file supplies a genuine parser diagnostic for the helper and CLI drill.
