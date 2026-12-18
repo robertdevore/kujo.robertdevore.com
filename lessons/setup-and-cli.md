@@ -20,6 +20,8 @@ A syntax error occurs before execution; changing capabilities cannot fix it. A r
 
 ## Editor setup
 
+In VS Code, install [Kujo Language Tools](https://marketplace.visualstudio.com/items?itemName=kujolang.kujo-language-tools) from the Marketplace. Open `examples/02.kujo` to see syntax highlighting and the Kujo K in Explorer and tabs.
+
 Use an editor integration that starts `kujo lsp` over standard input/output. Confirm the server binary is the same release your terminal uses. Keep diagnostics in the language server rather than writing editor-specific approximations of Kujo syntax. Lesson 21 returns to navigation, completion, and protocol limits.
 
 ## Working example
