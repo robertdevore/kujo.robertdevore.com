@@ -16,7 +16,7 @@ A failed evaluation may justify revision only if the action can be repeated safe
 
 ## Ecosystem boundary
 
-[Kujo Eval 2.0.0](https://github.com/kujolang/eval/releases/tag/v2.0.0) applies these patterns to standalone suites, workflows, and release gates. It reports pass, assertion failure, and incomplete evaluation separately. In CI, treat exit `2` as an incomplete or invalid evaluation and inspect the saved receipt and coverage. See the [Eval guide](https://docs.kujolang.ai/tools/eval/). The course example runs with the pinned Kujo 1.10.0 runtime and has no Eval dependency.
+[Kujo Eval 2.0.0](https://github.com/kujolang/eval/releases/tag/v2.0.0) applies these patterns to standalone suites, workflows, and release gates. It reports pass, assertion failure, and incomplete evaluation separately. In CI, treat exit `2` as an incomplete or invalid evaluation and inspect the saved receipt and coverage. See the [Eval guide](https://docs.kujolang.ai/tools/eval/). The course example runs with the pinned Kujo 1.11.0 runtime and has no Eval dependency.
 
 ## Professional pattern
 
@@ -32,7 +32,7 @@ Do not let the actor choose expected output after seeing its own answer. Do not 
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.10.0 runtime.
+From the course repository root, use the pinned Kujo 1.11.0 runtime.
 
 {{command}}
 
