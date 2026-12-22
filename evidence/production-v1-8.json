@@ -1,28 +1,28 @@
 {
-  "verifiedAt": "2026-11-23T04:53:06.060Z",
+  "verifiedAt": "2026-12-22T02:16:35.788Z",
   "base": "https://kujo.robertdevore.com",
   "receipts": [
     {
       "route": "/",
       "status": 200,
-      "sha256": "e3b8c269e52104e6985370837af394c6a69f69048eaa90280b9cc809cad2e62e",
+      "sha256": "9511620eeeb8e5c7d10f21f24219496356fb65d936f66f301ffe600f408f05d6",
       "checks": [
-        "Verified against 1.10.0"
+        "Verified against 1.11.0"
       ]
     },
     {
       "route": "/course/setup-and-cli/",
       "status": 200,
-      "sha256": "3d69be633cf9abade24917ff52eb2127a26b1f91a358a17fce88c04fc8eb2911",
+      "sha256": "8149fc961f62b615bb136416d7898b767e5b3b15bc692efb187a0c09b8ca072c",
       "checks": [
-        "npm install --global @kujolang/kujo-runtime@1.10.0",
+        "npm install --global @kujolang/kujo-runtime@1.11.0",
         "Windows x64"
       ]
     },
     {
       "route": "/course/optional-typing/",
       "status": 200,
-      "sha256": "7d3b44d703187243d71be6ae4f636bf0ac0cc990dc3b38eaef4f2cd38b376ea4",
+      "sha256": "078d960c4b61603665bcd05269dc33c55c548254cabd5e3c09146ea698bf64f6",
       "checks": [
         "The advisory analyzer now follows nested collection destructuring",
         "genuinely dynamic"
@@ -31,7 +31,7 @@
     {
       "route": "/course/editor-and-lsp/",
       "status": 200,
-      "sha256": "771502d92043081b19c070bb0567fe5cbc207df32a5d24903f8094523e0c82d4",
+      "sha256": "e0fa3ce333601fea6717c07ef12138da796921acdf4a4d2da7fdd3786989e80a",
       "checks": [
         "shares one analyzed-program model",
         "does not keep serving stale exports"
@@ -40,7 +40,7 @@
     {
       "route": "/course/structs-and-enums/",
       "status": 200,
-      "sha256": "2622f5522933807b5e458f70ff3a9d937475a0c7e45b3b8b4c7f7ac0df3d5113",
+      "sha256": "abe49c41318f89912231c85ba613e9e099ad97e196b5fb5047f67ec510636606",
       "checks": [
         "generator methods declared with <code>func*</code>",
         "shared alias progress"
@@ -49,13 +49,13 @@
     {
       "route": "/evidence/",
       "status": 200,
-      "sha256": "e6051cac13b03651aa064c4ac7c2c6753be6bdfbaac978d8539786bbac5a929f",
+      "sha256": "f04fa169b3553568222d3fc2958eed24fba450bd4701836338bc16d7cd24b68d",
       "checks": [
-        "Observed 1.10.0 VM",
+        "Observed 1.11.0 VM",
         "Qualified custom-enum matching remains a discrepancy"
       ]
     }
   ],
-  "verificationVersion": "1.10.0",
+  "verificationVersion": "1.11.0",
   "status": "passed"
 }

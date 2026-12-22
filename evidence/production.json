@@ -1,22 +1,22 @@
 {
-  "verifiedAt": "2026-11-23T04:53:04.901Z",
+  "verifiedAt": "2026-12-22T02:16:34.159Z",
   "base": "https://kujo.robertdevore.com",
   "addresses": [
     {
-      "address": "2606:4700:3035::6815:4cca",
-      "family": 6
-    },
-    {
-      "address": "2606:4700:3033::ac43:c8b4",
-      "family": 6
-    },
-    {
-      "address": "172.67.200.180",
+      "address": "104.21.16.1",
       "family": 4
     },
     {
-      "address": "104.21.76.202",
+      "address": "104.21.32.1",
       "family": 4
+    },
+    {
+      "address": "2606:4700:3030::6815:1001",
+      "family": 6
+    },
+    {
+      "address": "2606:4700:3030::6815:2001",
+      "family": 6
     }
   ],
   "tls": {
@@ -32,16 +32,16 @@
   "headers": {
     "alt-svc": "h3=\":443\"; ma=86400",
     "cache-control": "public, max-age=0, must-revalidate",
-    "cf-cache-status": "HIT",
-    "cf-ray": "a5ed9172db4c540f-ORD",
+    "cf-cache-status": "MISS",
+    "cf-ray": "a6dba00dda2e70f3-CMH",
     "content-encoding": "zstd",
     "content-security-policy": "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
     "content-type": "text/html",
-    "date": "Mon, 23 Nov 2026 04:53:05 GMT",
+    "date": "Tue, 22 Dec 2026 02:16:34 GMT",
     "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
     "permissions-policy": "camera=(), microphone=(), geolocation=()",
     "referrer-policy": "strict-origin-when-cross-origin",
-    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iMyoTfnACGAlA0vRWiz7TJxIx9LN6SUAEW0H0iiY1%2FNwJgwVHJOtghsxhCd%2Bs8mUEvePoU7QrNbHYWKpQCyJYwztJTbhANn8Hu%2BcKqwuteVwnfAR9ang6mVCZg7saXL88SCqlC%2FGRVQ76%2F4WDddLEquN9q4%3D\"}]}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ggSiadkj0RtQxmY2etsfU7a1bfH63K86jHIvbLIAnvlY9jMhVVcHCe55NoS54T3z25zadZ%2BpySPMFAs69owRmF%2FToHmZEs%2FbIurl8ItTF552Fk0rQWi%2BEG6NGIhPzN15JLrFqPDK0xk%3D\"}]}",
     "server": "cloudflare",
     "x-content-type-options": "nosniff",
     "x-frame-options": "DENY"
