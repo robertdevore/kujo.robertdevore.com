@@ -1,6 +1,6 @@
 ## Verification boundary
 
-The lesson verifier uses the official Kujo **1.11.0 macOS x64** binary, SHA-256 `3cab11522ed34d22be09d33ac16d5c4af9887ec0e70f8c4ef93818864d514c14`, from the published release at source `5d1eeca402f0dfbd1450452f796417fad0c5aa00`. This course was reverified on 2026-12-21. The upstream release also publishes Linux x64/arm64, macOS arm64 and Windows x64, plus all six runtime npm packages and a deterministic source archive. Local course verification does not claim a separate full course run on each platform.
+The lesson verifier uses the official Kujo **1.11.0 macOS x64** binary, SHA-256 `c256eedb7ab6629590de998fa066145ec8ce1f9b758a5350cdea366fc26f3e1b`, from the published release at source `82c79a67849d8b8c1ddf6998df3a64dea2c7aadc`. This course was reverified on 2026-12-21. The upstream release also publishes Linux x64/arm64, macOS arm64 and Windows x64, plus all six runtime npm packages and a deterministic source archive. Local course verification does not claim a separate full course run on each platform.
 
 Each of 40 lesson examples is checked and executed on the default VM, with exact expected stdout. Each intentional failure checks its exit category and diagnostic reason. [Download the current verification receipts](/verification.json). The repository also records package, stage-project, AI replay, browser, and production checks.
 
