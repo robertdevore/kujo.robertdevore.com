@@ -12,6 +12,12 @@ The descriptor is an application-owned JSON object with an inputSchema. The loca
 
 The reviewed MCP project supplies a local server framework, bounded file/resource controls, configurable exposure, and guidance for guarded remote deployments. Its deployment documentation assigns production ingress, TLS, authentication, secret custody, rate limits, and capacity planning to operators. Ability projection is a separate opt-in bridge with its own canonical contract.
 
+## Inspect a local mail adapter
+
+Try the [Kujo Email receipt exercise](https://docs.kujolang.ai/tools/email/) with the [0.1.0 preview](https://kujolang.ai/ecosystem/email/). From the Email checkout, run `./bin/kujo-email-mcp --self-check`. The adapter lists ten tools with `network_started` set to false.
+
+Suppose an agent only needs to report the queue depth. Which scope would you grant? Compare `email:queue:read` with `email:send:transactional` in the [adapter guide](https://github.com/kujolang/email/blob/v0.1.0/docs/MCP.md). Reading the queue requires only the first scope. Discovering the send tool gives the agent no permission to use it.
+
 ## Professional pattern
 
 Start with a local read-only tool. Preserve schemas, tool identity, effect declarations, and result contracts through adapters. Treat tool output and retrieved content as untrusted data. Keep transport metadata from selecting permissions or tenant scope.
