@@ -1,10 +1,10 @@
 {
-  "html_url": "https://github.com/kujolang/kujo/releases/tag/v1.11.0",
-  "published_at": "2026-12-22T01:54:55Z",
-  "tag_name": "v1.11.0",
+  "html_url": "https://github.com/kujolang/kujo/releases/tag/v1.12.0",
+  "published_at": "2026-12-31T21:47:44Z",
+  "tag_name": "v1.12.0",
   "target_commitish": "main",
-  "source_commit": "82c79a67849d8b8c1ddf6998df3a64dea2c7aadc",
-  "binary_sha256": "c256eedb7ab6629590de998fa066145ec8ce1f9b758a5350cdea366fc26f3e1b",
-  "archive_sha256": "27d86dfb753b3891a02065cded0faac7cea2afb5121bb9f97f3a6ee751f82b45",
-  "body": "## Kujo 1.11.0\n\nUse `kujo find` and `std.find` to discover files. Experimental `kujo grep` and `std.search` add text search. Database pools can bound wait queues and acquisition time, and PostgreSQL callers can request redacted results with SQLSTATE.\n\nThe VM remains the default. This release reduces startup work for simple VM scripts and improves ARM64 traversal and checked arithmetic in the optional native runtime.\n\n### Install\n\nNative archives and matching npm runtime packages cover Linux x64 and arm64, macOS x64 and arm64, and Windows x64. The release includes checksums, source and third-party notices.\n\n```sh\nnpm install --global @kujolang/kujo-runtime@1.11.0\nkujo --version\n```\n\nExisting standalone installations can use `kujo upgrade v1.11.0`. Package-managed installations use their original package manager.\n\nWave C and Wave D remain experimental. Participant SDK packages remain unpublished. The benchmark CLI now fails when required runtime modes fail. Some legacy benchmark examples use unsupported syntax or immutable assignments.\n\n[Release notes](https://github.com/kujolang/kujo/blob/main/docs/RELEASE_NOTES_1_11_0.md) · [Installation](https://docs.kujolang.ai/install/) · [Upgrading](https://docs.kujolang.ai/upgrade/)\n"
+  "source_commit": "c664762ef0e364e5183209b72a74c165e0a252f7",
+  "binary_sha256": "097e770b01faa2f167e8e1359f79cc99288bed757f8560ab95a320d29ab0f981",
+  "archive_sha256": "f149dac1bdd1ac7ad0427686b1631035d88a3ee3213ca9eda634c05f2d88438f",
+  "body": "## Kujo 1.12.0\n\nUse array and dictionary comprehensions, look up builtins offline with `kujo api`, and check for type mismatches with `kujo check --strict`. The VM uses checked Rust execution plans with bytecode fallback. Legacy JIT flags remain compatible without generating native code.\n\n- Asynchronous writes to the same path retain their order. Copies reject aliases before truncation.\n- Module imports refresh when the source changes. Mixed pending and cached promises preserve input order.\n- Database pools recover abandoned leases and reset sessions. HTTP callbacks use private VM stacks.\n- Test fixtures now check exit status alongside output. Add a sibling `.exit` file for intentional failures.\n\n### Install or upgrade\n\nDownload the archive for Linux x64/arm64, macOS x64/arm64, or Windows x64 below. Verify it against `checksums.txt` before extracting. For existing standalone installations, run `kujo upgrade --check` and then `kujo upgrade`. For npm, use `npm install --global @kujolang/kujo-runtime@1.12.0`.\n\nRun `kujo --version` and expect `kujo 1.12.0`.\n\n[Release notes](https://github.com/kujolang/kujo/blob/main/docs/RELEASE_NOTES_1_12_0.md) · [Installation](https://github.com/kujolang/kujo/blob/main/INSTALLATION.md) · [Changes since 1.11.0](https://github.com/kujolang/kujo/compare/v1.11.0...v1.12.0)\n"
 }

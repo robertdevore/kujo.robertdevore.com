@@ -28,7 +28,7 @@ A timeout inside one tool does not bound the entire workflow. A language's defau
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.11.0 runtime.
+From the course repository root, use the pinned Kujo 1.12.0 runtime.
 
 {{command}}
 
@@ -62,6 +62,4 @@ Kujo 1.6 includes a runtime-measurement foundation. Watchdog telemetry and RunLe
 
 ## Runtime optimization boundaries
 
-Kujo 1.10 reduces copying and reuses eligible compiled loops while preserving checked writes and retained snapshots. These are implementation changes, not permission to assume constant-time collection updates. Ordinary `kujo run` remains the course's VM path. JIT remains opt-in and experimental; historical workload timings are not general performance guarantees.
-
-VM-owned JIT memory reclamation is verified upstream on macOS and Linux. The pinned Windows backend can retain executable memory after VM destruction. Use external resource limits and process lifecycle controls where required; capability controls do not provide memory isolation.
+Kujo 1.10 reduces copying and reuses eligible compiled loops while preserving checked writes and retained snapshots. These are implementation changes, not permission to assume constant-time collection updates. Ordinary `kujo run` remains the course's VM path. Kujo 1.12.0 uses checked Rust execution plans with bytecode fallback. Earlier JIT timings do not predict current performance. Use external resource limits and process controls for memory isolation.

@@ -34,7 +34,7 @@ You are ready to assemble a local operations runner: validated request, explicit
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.11.0 runtime.
+From the course repository root, use the pinned Kujo 1.12.0 runtime.
 
 {{command}}
 

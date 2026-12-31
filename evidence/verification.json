@@ -1,7 +1,7 @@
 {
-  "version": "1.11.0",
-  "verifiedDate": "2026-12-21",
-  "binarySha256": "c256eedb7ab6629590de998fa066145ec8ce1f9b758a5350cdea366fc26f3e1b",
+  "version": "1.12.0",
+  "verifiedDate": "2026-12-31",
+  "binarySha256": "097e770b01faa2f167e8e1359f79cc99288bed757f8560ab95a320d29ab0f981",
   "lessons": {
     "10": {
       "sourceSha256": "9e38230ee258ec77ae485c7cf332200226b0552ac0a21bf33a0755c5f2a31f98",
@@ -466,7 +466,7 @@
       "failure": {
         "exit": 4,
         "stdout": "",
-        "stderr": "[KUJOVM001] [vm] Runtime Error: vec_dot() dimension mismatch: left has 1 dimensions but right has 2\n  --> 0:0\n\n"
+        "stderr": "[KUJOVM001] [vm] Runtime Error: vec_dot() dimension mismatch: left has 1 dimensions but right has 2\n  --> examples/33-break.kujo:1:7\n\n"
       }
     },
     "34": {
@@ -792,7 +792,7 @@
         "doctor"
       ],
       "exit": 0,
-      "stdout": "DOCTOR doctor\n  cwd: <course-root>\n\nEnvironment\n  PASS Git: git version 2.42.0\n  PASS Node.js: v26.12.1\n  PASS npm: 11.20.0\n  PASS PHP: PHP 8.4.16 (cli) (built: Dec 20 2025 09:42:27) (NTS clang 17.0.0)\n  PASS Composer: Composer version 2.9.5 2026-01-29 11:40:53\n\nRepository\n  PASS Git repository detected: inside repository\n  INFO Current Git branch: (detached HEAD)\n  WARN Git working tree: 13 changed paths\n        Repository has uncommitted changes (M docs/evidence.md, M evidence/projects.json, M evidence/release-checks.json, M evidence/release.json, M evidence/runtime-discrepancies.json)\n        Suggested fix: Review/stage/commit changes before handoff to CI or automation.\n\nProject signals\n  WARN WP-CLI: Deprecated: WP_CLI\\Runner::get_subcommand_suggestion(): Implicitly marking parameter $root_command as nullable is deprecated, the explicit nullable type must be used instead in phar:///usr/local/bin/wp/vendor/wp-cli/wp-cli/php/WP_CLI/Runner.php on line 1775\n        WP-CLI emitted warning/deprecation/fatal output: Deprecated: WP_CLI\\Runner::get_subcommand_suggestion(): Implicitly marking parameter $root_command as nullable is deprecated, the explicit nullable type must be used instead in pha\n        Suggested fix: Update WP-CLI and verify PHP compatibility for local tooling.\n  PASS package.json: present\n  INFO composer.json: missing\n  PASS node_modules directory: present\n  SKIP vendor directory\n  INFO WordPress project signal: not detected\n\nBuild scripts\n  INFO npm script inventory: build, deploy, preview, verify, verify:production\n\nSummary\n  8 passed, 2 warnings, 0 failed, 1 skipped\n  4 info\n\nRecommended next actions\n  • Review/stage/commit changes before handoff to CI or automation.\n  • Update WP-CLI and verify PHP compatibility to remove noisy output.\n  • Update WP-CLI and verify PHP compatibility for local tooling.\n",
+      "stdout": "DOCTOR doctor\n  cwd: <course-root>\n\nEnvironment\n  PASS Git: git version 2.42.0\n  PASS Node.js: v26.12.1\n  PASS npm: 11.20.0\n  PASS PHP: PHP 8.4.16 (cli) (built: Dec 20 2025 09:42:27) (NTS clang 17.0.0)\n  PASS Composer: Composer version 2.9.5 2026-01-29 11:40:53\n\nRepository\n  PASS Git repository detected: inside repository\n  INFO Current Git branch: (detached HEAD)\n  WARN Git working tree: changed paths (preview truncated)\n        Repository has uncommitted changes (M README.md, M assets/js/course.js, M course.json, M docs/about.md, M docs/build-1.md)\n        Suggested fix: Review/stage/commit changes before handoff to CI or automation.\n\nProject signals\n  WARN WP-CLI: Deprecated: WP_CLI\\Runner::get_subcommand_suggestion(): Implicitly marking parameter $root_command as nullable is deprecated, the explicit nullable type must be used instead in phar:///usr/local/bin/wp/vendor/wp-cli/wp-cli/php/WP_CLI/Runner.php on line 1775\n        WP-CLI emitted warning/deprecation/fatal output: Deprecated: WP_CLI\\Runner::get_subcommand_suggestion(): Implicitly marking parameter $root_command as nullable is deprecated, the explicit nullable type must be used instead in pha\n        Suggested fix: Update WP-CLI and verify PHP compatibility for local tooling.\n  PASS package.json: present\n  INFO composer.json: missing\n  PASS node_modules directory: present\n  SKIP vendor directory\n  INFO WordPress project signal: not detected\n\nBuild scripts\n  INFO npm script inventory: build, deploy, preview, verify, verify:production\n\nSummary\n  8 passed, 2 warnings, 0 failed, 1 skipped\n  4 info\n\nRecommended next actions\n  • Review/stage/commit changes before handoff to CI or automation.\n  • Update WP-CLI and verify PHP compatibility to remove noisy output.\n  • Update WP-CLI and verify PHP compatibility for local tooling.\n",
       "stderr": ""
     },
     "lsp": {

@@ -28,7 +28,7 @@ Do not store an entire transcript as a substitute for a useful receipt. Do not r
 
 ## Run it
 
-From the course repository root, use the pinned Kujo 1.11.0 runtime.
+From the course repository root, use the pinned Kujo 1.12.0 runtime.
 
 {{command}}
 
@@ -52,7 +52,7 @@ Design a receipt for your runner and a handoff for one bounded subtask. Include 
 - I tie verdicts to evidence.
 - I carry explicit boundaries through handoffs.
 
-## Experimental participant handoffs
+## Opt-in participant handoffs
 
 The alpha `kujo.interop-handoff/v1alpha1` contract carries controller-owned subject IDs, exact content-addressed result/selected-assurance references, participant correlation and completion knowledge. Closed participant and effect extensions retain their own semantics; private bodies, credentials and arbitrary metadata do not belong in the core.
 
