@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-12-22T02:16:34.159Z",
+  "verifiedAt": "2026-12-31T22:18:38.852Z",
   "base": "https://kujo.robertdevore.com",
   "addresses": [
     {
@@ -32,16 +32,16 @@
   "headers": {
     "alt-svc": "h3=\":443\"; ma=86400",
     "cache-control": "public, max-age=0, must-revalidate",
-    "cf-cache-status": "MISS",
-    "cf-ray": "a6dba00dda2e70f3-CMH",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a72ca9491c4db648-ORD",
     "content-encoding": "zstd",
     "content-security-policy": "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
     "content-type": "text/html",
-    "date": "Tue, 22 Dec 2026 02:16:34 GMT",
+    "date": "Thu, 31 Dec 2026 22:18:38 GMT",
     "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
     "permissions-policy": "camera=(), microphone=(), geolocation=()",
     "referrer-policy": "strict-origin-when-cross-origin",
-    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ggSiadkj0RtQxmY2etsfU7a1bfH63K86jHIvbLIAnvlY9jMhVVcHCe55NoS54T3z25zadZ%2BpySPMFAs69owRmF%2FToHmZEs%2FbIurl8ItTF552Fk0rQWi%2BEG6NGIhPzN15JLrFqPDK0xk%3D\"}]}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1UdBTuNikAeoxS3jbIozZ2TO%2Bc9Pw1SlOubxarL%2BdMLVztuvMxGl9EMhU2mBzEh0KInFz3s7k9cbyJmsq%2BPRGJkeV6aE70Wt5vZKt0UPWbuufXd8NSp9s2vJhNWkRl2iXeaN29M2l18%3D\"}]}",
     "server": "cloudflare",
     "x-content-type-options": "nosniff",
     "x-frame-options": "DENY"
